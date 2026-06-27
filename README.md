@@ -68,7 +68,7 @@ Menampilkan halaman awal sebelum pengguna melakukan pencarian.
 
 ### 2. Loading State
 
-![Loading State](assets/dua.jpeg)
+![Loading State](assets/33.jpeg)
 
 Menampilkan indikator loading saat aplikasi mengambil data dari API.
 
@@ -76,7 +76,7 @@ Menampilkan indikator loading saat aplikasi mengambil data dari API.
 
 ### 3. Hasil Pencarian Berhasil
 
-![Success State](assets/tiga.jpeg)
+![Success State](assets/2.jpeg)
 
 Menampilkan informasi cuaca yang berhasil diperoleh dari API.
 
@@ -161,4 +161,4 @@ npx expo start
 
 Tambahkan link Expo Snack di bawah ini:
 
-https://snack.expo.dev/@maayumi.s/weathefinder
+https://snack.expo.dev/@indri0606/blissful-red-stroopwafel
